@@ -1,0 +1,6 @@
+# terraform local files
+.terraform
+.terraform.tfstate
+.terraform.lock.hcl
+crash.log
+.terraform.tfstate.backup
